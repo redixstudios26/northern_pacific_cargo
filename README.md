@@ -16,7 +16,7 @@ Open http://localhost:3000. Supabase credentials are optional while exploring th
 
 ## Supabase setup
 
-The project includes browser and server Supabase clients in `src/lib/supabase/`. The dashboard supports email magic-link sign-in and a testable flight-plan workflow. Configure `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in `.env.local`. Never put a Supabase secret or service role key in a `NEXT_PUBLIC_` variable.
+The project includes browser and server Supabase clients in `src/lib/supabase/`. The `/login` page supports password sign-in, account creation, and email magic links, alongside a testable flight-plan workflow. Configure `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in `.env.local`. Never put a Supabase secret or service role key in a `NEXT_PUBLIC_` variable.
 
 Apply `supabase/migrations/202611170001_npc_flight_plans.sql` to create the private `npc_flight_plans` table and row-level security policies. In Supabase Auth URL Configuration, add `http://localhost:3000` to the redirect URL allow list. Then run `npm run dev`, sign in with an email address, and use **Plan a flight** to save a draft. The test account receives a magic link; flight plans are only visible to the user who created them.
 
