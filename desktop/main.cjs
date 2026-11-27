@@ -6,6 +6,7 @@ const fs = require('node:fs');
 
 const port = 4173;
 const address = `http://127.0.0.1:${port}`;
+app.setName('FedEx Virtual');
 let serverProcess;
 let mainWindow;
 
@@ -44,7 +45,7 @@ function openWindow() {
     height: 960,
     minWidth: 360,
     minHeight: 600,
-    title: 'Northern Pacific Cargo',
+    title: 'FedEx Virtual | Cargo Operations',
     backgroundColor: '#07111f',
     autoHideMenuBar: true,
     webPreferences: { contextIsolation: true, nodeIntegration: false, sandbox: true },
@@ -63,7 +64,7 @@ app.whenReady().then(async () => {
   } catch (error) {
     console.error(error);
     const { dialog } = require('electron');
-    dialog.showErrorBox('Northern Pacific Cargo could not start', String(error));
+    dialog.showErrorBox('FedEx Virtual could not start', String(error));
     app.quit();
   }
 });

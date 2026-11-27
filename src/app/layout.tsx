@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Northern Pacific Cargo | Operations',
-  description: 'Regional cargo airline operations management for Northern Pacific Cargo.',
+  title: 'FedEx Virtual | Cargo Operations',
+  description: 'FedEx Virtual regional cargo airline operations workspace.',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

@@ -1,5 +1,5 @@
 {
-  "name": "northern-pacific-cargo",
+  "name": "fedex-virtual",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -30,8 +30,8 @@
   },
   "main": "desktop/main.cjs",
   "build": {
-    "appId": "com.northernpacificcargo.desktop",
-    "productName": "Northern Pacific Cargo",
+    "appId": "com.fedexvirtual.desktop",
+    "productName": "FedEx Virtual",
     "asar": false,
     "directories": {
       "output": "outputs/installer"
